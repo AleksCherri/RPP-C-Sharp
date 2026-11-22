@@ -1,0 +1,8 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NotesChernyavski.MainPage">
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Button x:Name="CounterBtn" Text="Нажми меня"
+                Clicked="OnCounterClicked" />
+    </VerticalStackLayout>
+</ContentPage>
