@@ -28,6 +28,8 @@ public partial class NotePage : ContentPage
         {
             CurrentNote.Text = File.ReadAllText(_filePath);
             ResultLabel.Text = CurrentNote.Text;
+            // Console.WriteLine("\n\n\n\n\n" + CurrentNote.Text + "\n\n\n\n\n");
+            EditBuffer.Text = CurrentNote.Text;
         }
     }
 
@@ -46,5 +48,6 @@ public partial class NotePage : ContentPage
 
         CurrentNote.Text = string.Empty;
         ResultLabel.Text = string.Empty;
+        EditBuffer.Text = string.Empty;
     }
 }

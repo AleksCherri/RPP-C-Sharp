@@ -9,7 +9,8 @@
                HorizontalTextAlignment="Center"
                FontSize="20" />
 
-        <Editor Placeholder="Введите текст заметки"
+        <Editor x:Name="EditBuffer"
+                Placeholder="Введите текст заметки"
                 Text="{Binding Text}"
                 AutoSize="TextChanges"
                 HeightRequest="200" />
